@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Légkapu – Adatkezelési tájékoztató / Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; --bg:#f6f8fb; --fg:#0f1722; --muted:#5b6778; --card:#fff; --line:#e3e8ef; --accent:#1b66f5; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#0b0f16; --fg:#e8edf4; --muted:#9aa6b7; --card:#121823; --line:#212b3a; --accent:#6aa5ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { color: var(--fg); }
+  .muted { color: var(--muted); font-size: 14px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 16px 0; }
+  .lang { display:flex; gap:8px; margin: 12px 0 8px; }
+  .lang a { padding:6px 14px; border:1px solid var(--line); border-radius:999px; text-decoration:none; color:var(--accent); font-weight:600; font-size:14px; }
+  table { width:100%; border-collapse: collapse; font-size: 15px; }
+  th, td { text-align:left; padding:8px 10px; border-bottom:1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; text-transform: uppercase; letter-spacing: .04em; }
+  a { color: var(--accent); }
+  hr { border:0; border-top:1px solid var(--line); margin: 48px 0; }
+  .todo { background:#fff4d6; color:#5a4300; border:1px dashed #d9a400; border-radius:10px; padding:10px 14px; font-size:14px; }
+  @media (prefers-color-scheme: dark) { .todo { background:#3a2e00; color:#ffe39a; border-color:#8a6a00; } }
+</style>
+</head>
+<body>
+<main>
+
+<div class="lang"><a href="#hu">Magyar</a><a href="#en">English</a></div>
+
+<!-- ============================== MAGYAR ============================== -->
+<section id="hu" lang="hu">
+<h1>Légkapu – Adatkezelési tájékoztató</h1>
+<p class="muted">Hatályos: 2026. december 19. · Kiadó: Happy Gastro Kft · Kapcsolat: <a href="mailto:wolferi93@gmail.com">wolferi93@gmail.com</a></p>
+
+<div class="card">
+<p><strong>Röviden:</strong> a Légkapu nem hivatalos kliensalkalmazás a MyDroneSpace drónbejelentő szolgáltatáshoz. Nincs saját szerverünk, nem használunk hirdetést, nyomkövetést vagy elemzőszoftvert, és a pontos helyzetedet soha nem küldjük el sehova.</p>
+</div>
+
+<h2>1. Ki vagyunk, és mi ez az alkalmazás?</h2>
+<p>A Légkapu egy független fejlesztő által készített mobilalkalmazás, amely a magyarországi drónrepülések légtér-korlátozásainak megtekintésére és a repülések bejelentésére szolgál. <strong>Nem hivatalos alkalmazás, nincs kapcsolatban a HungaroControl Zrt.-vel és az R-SYS Kft.-vel.</strong> A bejelentéshez a saját, meglévő MyDroneSpace-fiókod szükséges.</p>
+
+<h2>2. Milyen adatokat kezel az alkalmazás?</h2>
+<div class="card">
+<table>
+<tr><th>Adat</th><th>Mire használjuk</th><th>Hová kerül</th></tr>
+<tr><td>E-mail-cím és jelszó (belépéskor)</td><td>Bejelentkezés a MyDroneSpace-fiókodba. A jelszót az alkalmazás a készüléken képzett lenyomattal (hash) küldi a szolgáltatónak, és nem tárolja.</td><td>A hivatalos MyDroneSpace-szolgáltatás és a mögötte álló Google Firebase-hitelesítés</td></tr>
+<tr><td>Munkamenet-adatok (token, süti)</td><td>Hogy ne kelljen minden indításkor újra belépned.</td><td>Kizárólag a készülék biztonságos tárolója (iOS Keychain / Android Keystore)</td></tr>
+<tr><td>Repülés- és drónadatok (terület, magasság, időpont, drón adatai)</td><td>A repülés bejelentése és a repüléseid, drónjaid megjelenítése.</td><td>A hivatalos MyDroneSpace-szolgáltatás</td></tr>
+<tr><td>Pontos helyzet (GPS)</td><td>Csak akkor és csak a készüléken: a térkép a helyzetedre igazításához és a saját pozíciód jelzéséhez. <strong>Nem küldjük el sehova.</strong></td><td>Marad a készüléken</td></tr>
+<tr><td>Térképcsempék kérése</td><td>A térkép megjelenítése. A csempeszerverek technikailag látják az IP-címedet és a megtekintett területet.</td><td>OpenStreetMap csempeszerver, a MyDroneSpace légtér-réteg szervere</td></tr>
+<tr><td>Értesítések (repülési idő, légtér-figyelmeztetések, élő állapot a zárképernyőn)</td><td>Figyelmeztetünk a repülésed lejáratára és arra, ha új korlátozás érinti a repülési területedet. A repülési területet az alkalmazás a letöltött korlátozásokkal a készüléken veti össze.</td><td>Csak a készüléken (helyi értesítések, nem használunk push-szervert)</td></tr>
+<tr><td>Beállítások (téma, nyelv, értesítések kapcsolói)</td><td>Az alkalmazás személyre szabása.</td><td>Csak a készüléken</td></tr>
+</table>
+</div>
+<p>Nem gyűjtünk analitikát, nem használunk hirdetési azonosítót, nem készítünk összeomlás-jelentést, és nem adunk el vagy osztunk meg adatot hirdetőkkel.</p>
+
+<h2>3. Jogalap és megőrzés</h2>
+<p>Az adatkezelés a te kérésedre, a szolgáltatás (bejelentkezés, repülésbejelentés) nyújtásához szükséges. A fejlesztőnek nincs szervere és nincs hozzáférése az adataidhoz. A szolgáltatóhoz (MyDroneSpace) küldött adatok megőrzésére a szolgáltató saját adatkezelési tájékoztatója vonatkozik: <a href="https://www.netbriefing.hu/HU/mydronespaceadatkezelesi.html">netbriefing.hu – MyDroneSpace adatkezelés</a>. A készüléken tárolt adatok az alkalmazás eltávolításával vagy a kijelentkezéssel törlődnek.</p>
+
+<h2>4. Jogaid</h2>
+<p>Az adataidat érintő kérések (hozzáférés, helyesbítés, törlés) a hivatalos MyDroneSpace-fiókodon keresztül intézhetők a szolgáltatónál. A Légkapuval kapcsolatos kérdéseiddel fordulj hozzánk: <a href="mailto:wolferi93@gmail.com">wolferi93@gmail.com</a>. Panasszal a Nemzeti Adatvédelmi és Információszabadság Hatósághoz (NAIH, <a href="https://www.naih.hu">naih.hu</a>) fordulhatsz.</p>
+
+<h2>5. Gyermekek</h2>
+<p>Az alkalmazás nem gyermekeknek készült, és tudatosan nem kezel gyermekektől származó adatot.</p>
+
+<h2>6. Változások</h2>
+<p>Ha az adatkezelés változik, ezt a tájékoztatót frissítjük, és a hatálybalépés dátumát módosítjuk.</p>
+</section>
+
+<hr>
+
+<!-- ============================== ENGLISH ============================== -->
+<section id="en" lang="en">
+<h1>Légkapu – Privacy Policy</h1>
+<p class="muted">Effective: 19 December 2026 · Publisher: Happy Gastro Kft · Contact: <a href="mailto:wolferi93@gmail.com">wolferi93@gmail.com</a></p>
+
+<div class="card">
+<p><strong>In short:</strong> Légkapu is an unofficial client for the MyDroneSpace drone-flight filing service. We run no server of our own, use no ads, tracking or analytics, and never send your precise location anywhere.</p>
+</div>
+
+<h2>1. Who we are and what this app is</h2>
+<p>Légkapu is a mobile app by an independent developer for viewing airspace restrictions for drone flights in Hungary and filing flights. <strong>It is an unofficial app and is not affiliated with HungaroControl Zrt. or R-SYS Kft.</strong> Filing a flight requires your own existing MyDroneSpace account.</p>
+
+<h2>2. What data does the app handle?</h2>
+<div class="card">
+<table>
+<tr><th>Data</th><th>Purpose</th><th>Where it goes</th></tr>
+<tr><td>Email address and password (when signing in)</td><td>Signing in to your MyDroneSpace account. The app sends a hash computed on your device and does not store your password.</td><td>The official MyDroneSpace service and the Google Firebase authentication behind it</td></tr>
+<tr><td>Session data (token, cookies)</td><td>So you don't have to sign in on every launch.</td><td>Only the device's secure storage (iOS Keychain / Android Keystore)</td></tr>
+<tr><td>Flight and drone data (area, height, time, drone details)</td><td>Filing the flight and showing your flights and drones.</td><td>The official MyDroneSpace service</td></tr>
+<tr><td>Precise location (GPS)</td><td>Only on your device: to centre the map on you and show your position. <strong>It is not sent anywhere.</strong></td><td>Stays on the device</td></tr>
+<tr><td>Map tile requests</td><td>Displaying the map. Tile servers can technically see your IP address and the area you view.</td><td>OpenStreetMap tile server, the MyDroneSpace airspace-layer server</td></tr>
+<tr><td>Notifications (time left, airspace alerts, live status on the lock screen)</td><td>Warning you when your flight is about to end and when a new restriction touches your flight area. The app compares your flight area with the downloaded restrictions on the device.</td><td>Device only (local notifications, we use no push server)</td></tr>
+<tr><td>Settings (theme, language, notification switches)</td><td>Personalising the app.</td><td>Device only</td></tr>
+</table>
+</div>
+<p>We collect no analytics, use no advertising identifier, produce no crash reports, and do not sell or share data with advertisers.</p>
+
+<h2>3. Legal basis and retention</h2>
+<p>Data is processed at your request and only as needed to provide the service (signing in, filing flights). The developer has no server and no access to your data. Retention of data sent to the service provider (MyDroneSpace) is governed by the provider's own privacy notice: <a href="https://www.netbriefing.hu/HU/mydronespaceadatkezelesi.html">netbriefing.hu – MyDroneSpace data protection</a>. Data stored on the device is removed when you sign out or uninstall the app.</p>
+
+<h2>4. Your rights</h2>
+<p>Requests concerning your data (access, correction, deletion) can be made with the service provider through your official MyDroneSpace account. For questions about Légkapu, contact us at <a href="mailto:wolferi93@gmail.com">wolferi93@gmail.com</a>. You may lodge a complaint with the Hungarian data protection authority NAIH (<a href="https://www.naih.hu">naih.hu</a>) or your local authority.</p>
+
+<h2>5. Children</h2>
+<p>The app is not intended for children and does not knowingly process their data.</p>
+
+<h2>6. Changes</h2>
+<p>If our data handling changes we will update this notice and its effective date.</p>
+</section>
+
+</main>
+</body>
+</html>
